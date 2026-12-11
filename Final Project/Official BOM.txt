@@ -1,0 +1,36 @@
+OFFICIAL BILL OF MATERIALS (BOM) - TEA BREW TIMER BASE
+=================================================================================================================
+
+#   ID      Component & Key Specs (Qty)                                        |  KEY / LEGEND
+-------------------------------------------------------------------------------+---------------------------------
+1   [OWN]   Adafruit ESP32-S3 Reverse TFT Feather (3.3V logic, PID 5691) (1)   |  [OWN]  = Already Owned
+2   [AMZ]   1.69" 240x280 ST7789V3 IPS 4-Wire SPI Display (B0DQ4R95TZ) (1)     |  [FREE] = Free Pile (Patterson)
+3   [AMZ]   8mm Waterproof Silver Metal Momentary Pushbuttons (B07VBL92P1) (5) |  [AMZ]  = Amazon Purchase ($50.83)
+4   [AMZ]   Mini Latching SPST Toggle Switches, 6mm Hole (B0BCJ748YD) (2)      |  [LOC]  = Local Pickup (Home Depot)
+5   [FREE]  ZYLTECH / MakerBot Endstop Micro Limit Switch w/ Lever (1)         |
+6   [FREE]  TCC P-840KP 40mm 8-Ohm 0.25W Dynamic Speaker (1)                   |  -------------------------------
+7   [FREE]  SEM 8A26BB 3V Cylindrical Vibration Motor (~12x10mm) (1)           |  COST SUMMARY
+8   [OWN]   2N2222 / PN2222A NPN Transistors (for speaker & motor) (2)         |  Amazon (7 items):       $50.83
+9   [OWN]   1N4001 Flyback Diodes (for speaker & motor) (2)                    |  Free Pile (5 items):     $0.00
+10  [OWN]   Resistors: 330-Ohm (base/speaker) & 10k-Ohm (NTC divider/pull-dn)  |  Already Owned (11):      $0.00
+11  [OWN]   3" Dia x 1/16" Thick Round Aluminum Warming Plate (1)              |  Home Depot Cork (1):    ~$1.48
+12  [AMZ]   2x 50x25mm 12V 7W Adhesive PI Heater Strips (B0FBGFBNVN) (1 pack)  |  -------------------------------
+13  [OWN]   SparkFun TB6612FNG Dual DC Motor Driver (1.2A/ch, 1 strip/ch) (1)  |  Remaining Out-of-Pocket:~$52.31
+14  [FREE]  ZYLTECH 100k-Ohm NTC Thermistor w/ 1m Cable (1)                    |
+15  [AMZ]   Permatex 81878 Ultra Copper High-Temp RTV Silicone (B0002UEOPA)(1) |
+16  [LOC]   Cork Thermal Insulation (Home Depot VG-CM4, trim to 3") (1)        |
+17  [AMZ]   Qimoo 3.7V 2500mAh LiPo w/ JST-PH 2.0mm & PCM (B0CNLNG835) (1)     |
+18  [AMZ]   USB-C PD3.0 9V/12V Trigger Module, 5A/100W (B0D4783584) (1)        |
+19  [FREE]  MP1584EN Mini 3A Adj. Buck Converter (lock to 5.00V out) (1)       |
+20  [OWN]   30W+ USB-C PD Wall Charger & USB-C to USB-C Cable (1)              |
+21  [OWN]   USB-C Male 2-Pin Power Pigtail Cable (5V buck -> Feather) (1)      |
+22  [OWN]   22 AWG Stranded Hookup Wire & Heat-Shrink Tubing                   |
+23  [OWN]   Protoboard / Perfboard & Mounting Hardware                         |
+24  [OWN]   PETG / ABS 3D Printer Filament (heat-resistant enclosure)          |
+
+CRITICAL ASSEMBLY NOTES:
+- LiPo (B0CNLNG835): Swap reversed Red/Black crimp pins in JST-PH plug before connecting to Feather.
+- Buck (MP1584EN): Calibrate to 5.00V with multimeter/divider and lock trimpot before connecting to Feather.
+- Heater (B0FBGFBNVN + TB6612FNG): Wire one 12V 7W strip to AO1/AO2 and the second to BO1/BO2 (0.58A/ch).
+- PD Trigger (B0D4783584): Lock at 12V (or 9V) with key-lock; never exceed TB6612FNG's 13.5V VM max.
+- Speaker (TCC P-840KP) & Motor (SEM 8A26BB): Drive each via its own 2N2222 + 1N4001 + base/series resistors.
